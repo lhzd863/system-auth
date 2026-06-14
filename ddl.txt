@@ -1,0 +1,120 @@
+create table system_tenant_user
+(
+    _rid INTEGER primary key AUTOINCREMENT ,
+	tenant_id varchar(128),
+    user_id varchar(128),
+    create_time varchar(19),
+    create_user varchar(128),
+    enable char(1)
+);
+
+
+create table system_tenant
+(
+    _rid INTEGER primary key AUTOINCREMENT ,
+    id varchar(128),
+	tenant_name varchar(128),
+    description  text,
+    create_time varchar(19),
+    create_user varchar(128),
+    update_time varchar(19),
+    update_user varchar(128),
+    enable char(1)
+);
+
+CREATE TABLE system_menu (
+    _rid INTEGER primary key AUTOINCREMENT ,
+    id varchar(128),
+    path text,
+	pid varchar(128),
+	meta_title varchar(128),
+	meta_icon varchar(128),
+	description text,
+    create_time varchar(19),
+	create_user varchar(128),
+    update_time varchar(19),
+	update_user varchar(128),
+	enable char(1),
+	seq INTEGER
+);
+
+CREATE TABLE system_role_menu (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    role_id varchar(128),
+	menu_id varchar(128),
+    menu_name varchar(128),
+    menu_type varchar(30),
+    menu_path varchar(128),
+    parent_id INTEGER,
+    permission varchar(128),
+    sort INTEGER,
+    create_time varchar(19),
+	enable char(1)
+);
+
+CREATE TABLE system_user_role (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+	user_id varchar(128),
+    role_id varchar(128),
+    create_time varchar(19),
+	enable char(1)
+);
+
+CREATE TABLE system_user (
+    _rid INTEGER PRIMARY KEY AUTOINCREMENT,
+    id varchar(128),
+    user_name varchar(128),
+    password varchar(128),
+	contact varchar(128),
+	description text,
+    create_time varchar(19),
+	create_user varchar(128),
+    update_time varchar(19),
+	update_user varchar(128),
+	enable char(1)
+);
+
+
+CREATE TABLE system_role (
+    _rid INTEGER PRIMARY KEY AUTOINCREMENT,
+    id varchar(128),
+    role_name varchar(128),
+	description text,
+    create_time varchar(19),
+	create_user varchar(128),
+    update_time varchar(19),
+	update_user varchar(128),
+	enable char(1)
+);
+
+
+CREATE TABLE system_menu (
+    _rid INTEGER PRIMARY KEY AUTOINCREMENT,
+    id varchar(128),
+    path text,
+	pid INTEGER,
+	meta_title varchar(128),
+	meta_icon varchar(128),
+	description text,
+    create_time varchar(19),
+	create_user varchar(128),
+    update_time varchar(19),
+	update_user varchar(128),
+	enable char(1),
+	seq INTEGER,
+    sort INTEGER
+);
+
+
+CREATE TABLE system_casbin (
+    _rid INTEGER PRIMARY KEY AUTOINCREMENT,
+    id varchar(128),
+    ptype VARCHAR(30),
+    v0 VARCHAR(256),
+    v1 VARCHAR(256),
+    v2 VARCHAR(256),
+    v3 VARCHAR(256),
+    v4 VARCHAR(256),
+    v5 VARCHAR(256),
+	remark text
+)

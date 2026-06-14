@@ -1,0 +1,1 @@
+go run main.go -i config.json -c 0.0.0.0 -p 18803

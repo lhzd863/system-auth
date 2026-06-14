@@ -1,0 +1,9 @@
+{
+    "meta_host": "101.133.150.9",
+    "meta_port": 13341,
+    "token_secret": "your-secret-key-here",
+    "token_algorithm": "HS256",
+    "rqlite_consistency": "strong",
+    "rqlite_username": "",
+    "rqlite_password": ""
+}
